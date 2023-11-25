@@ -1,7 +1,7 @@
 ---
 ## Quick Links 📘
 
-- [Project Overview](#project-overview)
+- [Project Overview](#[project-overview](https://github.com/bxn0/ourWinch/wiki/Project-Title-and-Description))
 - [Installation Guide](#installation-guide)
 - [Feature Documentation](#feature-documentation)
 
