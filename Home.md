@@ -12,7 +12,7 @@ Before we dive into the serious stuff, here’s a joke to get your coding neuron
 
 ## Navigating Through the Enchanted Wiki Forest 🌲
 
-Fear not, brave explorer! Our sidebar is your magical compass. With a click here and a scroll there, you'll uncover the hidden treasures of OurWinch-Nøsted-App. Each page in our sidebar is like a doorway to a new adventure:
+Fear not, brave explorer! Our pages on the right are your magical compass. With a click here and a scroll there, you'll uncover the hidden treasures of OurWinch-Nøsted-App. Each page in our sidebar is like a doorway to a new adventure:
 
 - 🗝️ **Dummy Credentials**: For those who dare to step into the app with the secret keys!
 - 🖥️ **App Demonstration**: A sneak peek into the mystical lands of our app interface.
