@@ -2,7 +2,7 @@
 
 Hello and a hearty welcome to the digital haven of OurWinch-Nøsted-App! 🌟 This isn't just a Wiki; it's a magical guidebook through the enchanted forest of OurWinch's digital realm. Here, you'll find everything from the mystical incantations (aka code) to the secret spells (aka features) that make OurWinch-Nøsted-App as mesmerizing as a unicorn in a field of four-leaf clovers.
 
-## A Little Humor to Lighten Your Code 🤣
+## A Little Humor 🤣
 
 Before we dive into the serious stuff, here’s a joke to get your coding neurons firing with a chuckle:
 
