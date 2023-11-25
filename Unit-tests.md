@@ -1,4 +1,5 @@
 #Login
+{ 
 public AccountControllerTests()
 {
     var userManagerMock = new Mock<UserManager<ApplicationUser>>(
@@ -92,3 +93,4 @@ public void Login_GET_ReturnsViewResult()
      Assert.Equal("Index", redirectToActionResult.ActionName);
      Assert.Equal("Dashboard", redirectToActionResult.ControllerName);
  }
+}
