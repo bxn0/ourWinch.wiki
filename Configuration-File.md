@@ -1,5 +1,5 @@
 Create an appsettings.json file with the following content:
-
+<pre>
 {
   "Logging": {
     "LogLevel": {
@@ -17,7 +17,7 @@ Create an appsettings.json file with the following content:
     "SecretKey": "Your-MailJet-SecretKey"
   }
 }
-
+</pre>
 ## Descriptions:
 
 ### LogLevel: Determines the logging levels.
