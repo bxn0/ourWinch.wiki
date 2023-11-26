@@ -1,5 +1,6 @@
 Create an appsettings.json file with the following content:
 <pre>
+```csharp
 {
   "Logging": {
     "LogLevel": {
