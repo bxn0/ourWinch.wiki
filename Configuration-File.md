@@ -1,6 +1,7 @@
-Create an appsettings.json file with the following content:
-<pre>
+## Create an appsettings.json file with the following content:
 ```csharp
+<pre>
+
 {
   "Logging": {
     "LogLevel": {
