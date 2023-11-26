@@ -2,7 +2,7 @@
 
 
 ***   
-![image](https://github.com/bxn0/ourWinch/assets/82652466/36ff4b07-848c-4f68-87df-430a94832728)
+
 
 ***
 
