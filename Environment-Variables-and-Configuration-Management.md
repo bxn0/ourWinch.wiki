@@ -1,5 +1,6 @@
 ## Program.cs file, explain the configuration processes and environment variables.
 <pre>
+<code>
 // ...
 
 // App Configuration
@@ -37,4 +38,5 @@ else
 }
 
 // 
+</code>
 </pre>
