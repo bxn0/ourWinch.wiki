@@ -1,4 +1,5 @@
 ## Program.cs file, explain the configuration processes and environment variables.
+```csharp
 <pre>
 <code>
 // ...
