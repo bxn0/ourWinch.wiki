@@ -1,18 +1,52 @@
-The application provides protection against Cross-Site Scripting (XSS) attacks by appropriately filtering or escaping user inputs and outputs, preventing potentially dangerous content within the application.
+## Protection Against XSS (Cross-Site Scripting)
 
-<p>@Html.Raw(Model.UserInput)</p>
+1. **Encoded Output by Razor**: 
+   - Razor syntax automatically encodes the output to prevent XSS.
+   - Examples include `@Model.Property` or `@Html.DisplayNameFor`, where the output is HTML-encoded.
 
-## Error Tracking and Logging
-## Logging Strategy
-In this project, the built-in ILogger interface provided by ASP.NET Core is used for logging operations. Logging is an essential tool for understanding the application's state, detecting errors, and monitoring performance.
+2. **Strongly Typed ViewModels**: 
+   - Usage of strongly typed models (e.g., `@model LoginViewModel`) helps in rendering trusted data.
+   - Properties in these models are validated and sanitized before use.
 
-## Used Logging Tools
-ILogger: The ILogger interface of ASP.NET Core is used for logging operations within the application, simplifying and managing logging processes.
-## Logging Strategy
-Logging in the ServiceSkjemaController is based on the following strategy:
+3. **Input Field Encoding**: 
+   - The `asp-for` attribute ensures safe encoding in data binding for input fields.
+   - This automatic encoding in HTML prevents XSS attacks.
 
- Logging Levels: Logging levels are used to log events at different levels of importance. Levels such as Information, Warning, and Error can be utilized.
-Logging Messages: Logging messages are carefully crafted to express the event in a clear and understandable way. Well-formulated messages enhance the understanding of information within the log.
-## Example Logging Code
+4. **Model Validation**: 
+   - `ModelState.IsValid` check in actions like Register and Login ensures data adheres to the expected format.
+   - Reduces the risk of processing malicious input.
 
-//_logger.LogInformation("GetServiceSkjema called, ID: {ID}", id);
+5. **Use of Strongly Typed ViewModels**: 
+   - View models (e.g., `RegisterViewModel`, `LoginViewModel`) are used instead of direct user input.
+   - Minimizes the risk of script injection through individual validation and sanitization.
+
+## Protection Against CSRF (Cross-Site Request Forgery)
+
+1. **Anti-CSRF Token**: 
+   - `@Html.AntiForgeryToken()` generates a hidden form field for CSRF protection.
+   - Ensures form submission is from the site itself.
+
+2. **Anti-CSRF Tokens with `[ValidateAntiForgeryToken]`**: 
+   - Used in POST actions like Register, Login, and Logout.
+   - Ensures POST requests include a valid anti-CSRF token.
+
+3. **Identity Framework**: 
+   - ASP.NET Core's Identity framework (SignInManager, UserManager) provides CSRF protection.
+   - Manages and validates tokens for authentication cookies.
+
+4. **Role-Based Authorization**: 
+   - `[Authorize]` attribute in methods like Register restricts access to authenticated users.
+   - Adds an extra layer of security.
+
+5. **Password Management**: 
+   - UserManager handles user creation and password hashes.
+   - Ensures secure password storage and reduces password-related attacks.
+
+6. **Input Validation**: 
+   - Crucial for preventing XSS attacks.
+   - ASP.NET Core's frameworks ensure inputs meet specific criteria.
+
+7. **Lockout Mechanism**: 
+   - In the Login method, `lockoutOnFailure: true` in `PasswordSignInAsync` prevents brute force attacks.
+
+8. **Microsoft.Owin.Security.OAuth**
